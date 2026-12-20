@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "keymacro",
+  "version": "${version}",
+  "name": "Prxnc Mod",
+  "description": "Eigene Tasten-Makros: Taste X löst Linksklick, Rechtsklick, Springen usw. aus. Mit Delay, Zufall, Toggle und mehr.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.keymacro.KeyMacroClient"]
+  },
+  "mixins": [
+    { "config": "keymacro.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
